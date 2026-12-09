@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Thị Thùy Dung
+- Mã học viên: 2A202603552
+- Lớp: K5 - Track 1
+- Sản phẩm AI: Trợ lý AI hỗ trợ tư vấn dịch vụ, đặt lịch và nhắc lịch tái khám qua tin nhắn cho chuỗi phòng khám nha khoa vừa và nhỏ.
 
 | Nhiệm vụ | File |
 |---|---|
